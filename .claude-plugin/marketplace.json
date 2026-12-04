@@ -1,0 +1,15 @@
+{
+  "name": "ford-motor-company",
+  "description": "Plugins published by Ford Motor Company",
+  "owner": {
+    "name": "Ford Motor Company",
+    "email": "mservic9@ford.com"
+  },
+  "plugins": [
+    {
+      "name": "ford-vehicle-mcp",
+      "source": "./",
+      "description": "Browse Ford models, model details and starting MSRP, new Ford inventory at U.S. dealers, and nearby Ford dealers."
+    }
+  ]
+}

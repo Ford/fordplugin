@@ -1,0 +1,20 @@
+{
+  "name": "ford-vehicle-mcp",
+  "displayName": "Ford",
+  "version": "1.1.0",
+  "description": "Browse Ford vehicle models, review model details and starting MSRP, search new Ford vehicles at U.S. dealers, and find nearby Ford dealers.",
+  "author": {
+    "name": "Ford Motor Company",
+    "email": "mservic9@ford.com",
+    "url": "https://www.ford.com/"
+  },
+  "homepage": "https://www.ford.com/shared/ford-vehicle-mcp/ford-mcp-documentation.html",
+  "repository": "https://github.com/Ford/fordplugin",
+  "license": "Apache-2.0",
+  "keywords": ["ford", "vehicles", "inventory", "msrp", "dealers", "dealer-locator"],
+  "icon": "./assets/ford-logo.png",
+  "documentationUrl": "https://www.ford.com/shared/ford-vehicle-mcp/ford-mcp-documentation.html",
+  "supportUrl": "https://www.ford.com/help/contact/",
+  "privacyPolicyUrl": "https://www.ford.com/help/privacy/",
+  "termsOfServiceUrl": "https://www.ford.com/help/terms/"
+}

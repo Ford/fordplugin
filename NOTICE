@@ -1,0 +1,12 @@
+Ford vehicle plugin for Claude
+Copyright 2026 Ford Motor Company
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Trademarks: Ford, the Ford Oval logo (including assets/ford-logo.png) and Ford vehicle
+names are trademarks of Ford Motor Company. As stated in Section 6 of the Apache License,
+the license does not grant permission to use these trademarks.
+
+The Ford vehicle service this plugin connects to is not covered by this license. Its use is
+subject to the Ford Terms of Use (https://www.ford.com/help/terms/) and the Ford Privacy
+Notice (https://www.ford.com/help/privacy/).

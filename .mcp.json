@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ford-vehicle-mcp": {
+      "type": "http",
+      "url": "https://www.ford.com/ford-vehicle-mcp/mcp"
+    }
+  }
+}
