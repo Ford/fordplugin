@@ -41,6 +41,7 @@ Read [references/filter-mapping.md](references/filter-mapping.md) before buildin
 - **View shown:** don't re-list cards, dealers, prices, or disclosures. Give 1-2 sentences from the payload (count from `total_results`, nameplate, where, and any section-6 caveat), optionally naming one best fit (closest, cheapest), then one next step.
 - **No view:** use the compact listing in section 5.
 - Assume the view is shown unless the shopper says they can't see it or the host is text-only.
+<!-- [UNVERIFIED: whether the host shows the view alongside model text; check in developer mode.] -->
 
 Read [references/state-playbook.md](references/state-playbook.md) for each `data.state` (`results`, `no_results`, `location_required`, `unsupported_nameplate`, `error`). With a view, point to its ZIP form or suggestions first; ask in chat only if no view is shown.
 
@@ -60,6 +61,7 @@ Read [references/voice-and-honesty.md](references/voice-and-honesty.md) for tone
 - Freshness: say "as of this search"; never "live" or "up to date".
 - Catalog data doesn't prove local availability; inventory data doesn't prove catalog specs. Keep them separate.
 - Never ask for, guess, repeat, or reveal a VIN; listing details open from the results view, not from you.
+<!-- [PLACEHOLDER: compliance reviewer/date for price, availability and disclosure wording] -->
 
 ## 7. Close
 

@@ -1,7 +1,7 @@
 {
   "name": "ford-vehicle-mcp",
   "displayName": "Ford",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Browse Ford vehicle models, review model details and starting MSRP, search new Ford vehicles at U.S. dealers, and find nearby Ford dealers.",
   "author": {
     "name": "Ford Motor Company",
